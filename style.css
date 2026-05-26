@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 62.5%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    background-color: rgb(202, 202, 202);
+    /* background-color: rgb(7, 6, 87); */
+}
+
+.seccionTitulo {
+    width: 100%;
+    font-size: 3rem;
+    text-align: center;
+    padding: 2rem;
+    padding-top: 3rem;
+}
+
+.tituloPrincipal {
+    font-size: 5rem;
+    font-weight: bold;
+}
+
+.textoAdicional {
+    padding: 2rem;
+}
+
+.seccionJuego {
+    width: 100%;
+    max-width: 110rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background-color: rgb(246, 244, 244);
+    border-radius: 1rem;
+}
+
+.contadorIntentos {
+    font-size: 2rem;
+    align-self: flex-start;
+}
+
+.seccionPrincipal {
+    margin-top: 2rem;
+    width: 100%;
+    height: 58rem;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.botonJuego {
+    width: 20rem;
+    height: 10rem;
+    border: 0.2rem rgb(205, 205, 205) solid;
+    border-radius: 1rem;
+    background-color: rgba(90, 157, 229, 0.746);
+}
+
+.botonJuego:hover {
+    background-color: rgb(115, 167, 240);
+}
+
+.ganador {
+    width: 20rem;
+    height: 10rem;
+    border: 0.2rem rgb(205, 205, 205) solid;
+    border-radius: 1rem;
+    font-size: 2.3rem;
+    background-color: rgb(49, 93, 189);
+}
+
+.ganador:hover {
+    background-color: rgb(60, 126, 208);
+}
+
+.tachar {
+    background-color: rgb(226, 226, 226);
+    width: 20rem;
+    height: 10rem;
+    border: 0.2rem rgb(205, 205, 205) solid;
+    border-radius: 1rem;
+}
+
+.botonReiniciar {
+    width: 35rem;
+    height: 5rem;
+    font-size: 3rem;
+    border-radius: 1rem;
+    background-color: rgb(220, 58, 58);
+}
+
+.botonReiniciar:hover {
+    background-color: rgb(249, 23, 23);
+}
